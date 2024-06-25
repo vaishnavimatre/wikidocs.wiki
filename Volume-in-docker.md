@@ -1,4 +1,4 @@
-Volumes in docker
+**Volumes in docker**
 
 •	Volume are persistant data stores implemented by the container engine.
 
@@ -14,7 +14,7 @@ Volumes in docker
 
 •	Volumes can be more safely shared among multiple Choose the -v or --mount flag
 
-Choose the -v or --mount flag
+**Choose the -v or --mount flag**
 
 •	In the case of named volumes, the first field is the name of the volume, and is unique on a given host machine. For anonymous volumes, the first field is omitted.
 
